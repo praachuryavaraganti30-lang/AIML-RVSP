@@ -1,5 +1,5 @@
- Smart Driver Drowsiness Detection System using AI and Computer Vision
- Project Description
+ **Smart Driver Drowsiness Detection System using AI and Computer Vision**
+ **Project Description**
 
 This project implements a smart driver drowsiness detection system using AI, computer vision, and deep learning techniques. The system continuously monitors a driver’s facial features through a camera and detects early signs of fatigue such as prolonged eye closure, frequent blinking, and yawning.
 
