@@ -1,4 +1,5 @@
- **Smart Driver Drowsiness Detection System using AI and Computer Vision**
+**Smart Driver Drowsiness Detection System using AI and Computer Vision**
+
  **Project Description**
 
 This project implements a smart driver drowsiness detection system using AI, computer vision, and deep learning techniques. The system continuously monitors a driver’s facial features through a camera and detects early signs of fatigue such as prolonged eye closure, frequent blinking, and yawning.
@@ -7,7 +8,7 @@ It provides real-time audio/visual alerts to warn the driver and prevent acciden
 
 To scale beyond a basic prototype, the project also explores future integration with Advanced Driver Assistance Systems (ADAS) and sensor fusion techniques.
 
- Problem Statement
+ **Problem Statement**
 
 Driver drowsiness is one of the leading causes of road accidents, especially during:
 
@@ -29,7 +30,7 @@ Lack real-time automated alerts
 
 This results in delayed reactions and increased accident risk.
 
- Proposed Solution
+ **Proposed Solution**
 
 The proposed system uses:
 
@@ -43,7 +44,7 @@ An alert mechanism to immediately warn the driver
 
 By analyzing temporal facial patterns, the system can detect drowsiness early and respond instantly.
 
- Features
+ **Features**
 
 Real-time driver face monitoring
 
@@ -59,7 +60,7 @@ Non-invasive and camera-based approach
 
 Suitable for real-time and embedded deployment
 
- Technologies Used
+ **Technologies Used**
 
 Python
 
@@ -71,7 +72,7 @@ Machine Learning
 
 Computer Vision
 
- Dataset Used
+ **Dataset Used**
 
 Dataset Name: Open–Closed Eyes Dataset
 
@@ -87,13 +88,14 @@ Realistic lighting and facial variations
 
 Suitable for real-time video analysis
 
- System Components
+ **System Components**
 Component	Function
 Camera	Captures real-time video of driver
 Processing Unit (PC / Edge Device)	Runs AI and vision algorithms
 CNN Model	Classifies alert vs drowsy state
 Alert System	Audio / visual warning
- Block Diagram
+
+ **Block Diagram**
            [ Camera ]
                |
        [ Video Frame Capture ]
@@ -106,7 +108,7 @@ Alert System	Audio / visual warning
                |
        [ Audio / Visual Alert ]
 
-📈 Results & Performance
+ **Results & Performance**
 
 Accuracy: 90–95% under clear visibility
 
@@ -116,7 +118,7 @@ Performance: Best in daylight and moderate-light conditions
 
 Limitation: Reduced accuracy with occlusions (glasses, masks)
 
-Future Scope
+ **Future Scope**
 
 Integration with ADAS systems
 
@@ -130,6 +132,6 @@ Deployment on embedded platforms (Raspberry Pi, Jetson Nano)
 
 Use in industrial safety and aviation monitoring
 
-Conclusion
+ **Conclusion**
 
 This project demonstrates an AI-based real-time driver drowsiness detection system that effectively identifies fatigue using facial behavior analysis. With high accuracy and low latency, the system provides a strong foundation for road safety enhancement and intelligent vehicle systems.
